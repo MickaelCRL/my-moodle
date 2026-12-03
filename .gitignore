@@ -1,0 +1,17 @@
+# Données locales : base SQLite (contient le token), fichiers téléchargés, cache
+data/
+*.sqlite
+*.sqlite3
+*.db
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Front
+frontend/node_modules/
+frontend/dist/
+# Divers
+*.log
+.env
+data-demo/

@@ -65,5 +65,7 @@ if ($Background) {
     }
     Write-Host "Mon Moodle : $url   (Ctrl+C pour arrêter)"
     Push-Location $backend
+    # Les journaux du serveur passent par stderr : ne pas les traiter comme des erreurs.
+    $ErrorActionPreference = 'Continue'
     try { & $py -m app } finally { Pop-Location }
 }
